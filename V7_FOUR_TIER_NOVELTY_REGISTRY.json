@@ -1,0 +1,53 @@
+{
+  "schema": "cain42.v7_four_tier_novelty_registry.v1",
+  "generated_at_utc": "2026-12-15T18:22:00Z",
+  "novelty_tiers_definition": {
+    "Tier_1": "New to the current CAIN execution.",
+    "Tier_2": "New to the current CAIN research lineage.",
+    "Tier_3": "Previously known in published literature but independently rediscovered or adapted autonomously.",
+    "Tier_4": "Credibly novel relative to reviewed prior art (NONE claimed without formal literature proof)."
+  },
+  "tier_4_claims_count": 0,
+  "mechanisms": [
+    {
+      "id": "V7-M1",
+      "name": "Autonomous Law-to-Inverse Compilation",
+      "novelty_tier": "Tier_2_within_CAIN_Tier_3_vs_literature",
+      "human_scaffolding": "Generic involution (f(f(x))=x) and cancellation (g(f(x))=x, g(f(x,v),v)=x) observational probing schemas over abstract DomainDSL.",
+      "autonomous_contribution": "Identifies which forward primitives satisfy involution/cancellation laws in an unseen DSL (including composite theorems like twist(twist(x,v),v)=x, baffine(baffine(x,v),v)=x, phase_shift(phase_shift(s,k),k)=s) and compiles them directly into verified exact inverses without enumerative search.",
+      "prior_art_assessment": "Related to algebraic term-rewriting & e-graph synthesis (Willsey et al. POPL 2021, Ruler Nandi et al. OOPSLA 2021) and inverse semantics (FlashMeta Polozov & Gulwani OOPSLA 2015). Not claimed as Tier 4 global literature priority."
+    },
+    {
+      "id": "V7-M2",
+      "name": "Two-Stage Early-Exit Adversarial Validation",
+      "novelty_tier": "Tier_2_within_CAIN_Tier_3_vs_literature",
+      "human_scaffolding": "8-case fast boundary filter followed by 32-case full round-trip verifier.",
+      "autonomous_contribution": "Rejects invalid/cheat inverse candidates in 3-9 ops instead of 144 ops while maintaining >=99% round-trip soundness on survivors.",
+      "prior_art_assessment": "Standard counterexample-guided inductive synthesis (CEGIS, Solar-Lezama 2008) / fast-fail fuzzing pattern. Tier 3."
+    },
+    {
+      "id": "V7-M3",
+      "name": "Soft Empirical-Bayes Causal Yield Re-Ranking (Zero Hard Deletion)",
+      "novelty_tier": "Tier_2_within_CAIN_Tier_3_vs_literature",
+      "human_scaffolding": "Laplace-smoothed ROI formula (hits+0.5)/(ops+50.0) over micro-probe traces.",
+      "autonomous_contribution": "Ranks discovered inverses and forward primitives from live causal traces without deleting rare-but-essential binary inverses (directly repairing V6's -0.0521 bitvector regression).",
+      "prior_art_assessment": "Related to Thompson/Empirical-Bayes bandit operator selection & DreamCoder recognition-guided search (Ellis et al. PLDI 2021). Tier 3."
+    },
+    {
+      "id": "V7-M4",
+      "name": "Law-Canonical 2-Step Compositional Macro-Inverses + Adaptive Regression Budget",
+      "novelty_tier": "Tier_2_within_CAIN_Tier_3_vs_literature",
+      "human_scaffolding": "2-step composition template + algebraic redundancy filter + regression-cap heuristic.",
+      "autonomous_contribution": "Selects co-occurring AST pairs from training solutions, filters pairs that cancel under autonomously discovered laws, validates 2-step inverses via 2-stage falsifier, and adapts goal-regression cap.",
+      "prior_art_assessment": "Related to library abstraction / macro composition in DreamCoder & Stitch (Bowers et al. POPL 2023). Tier 3."
+    },
+    {
+      "id": "V7-M5",
+      "name": "Verified State-Digest Rollback & Online Streaming Yield Refinement (G5)",
+      "novelty_tier": "Tier_2_within_CAIN_Tier_3_vs_literature",
+      "human_scaffolding": "Dev-fold generation election + SHA-256 state-digest rollback check + periodic 12-task online re-ranking.",
+      "autonomous_contribution": "Detects when G4 plateaus or regresses, rolls back with cryptographic verification of restored ancestor state, preserves the failed generation in hash-chained lineage, and refines operator ordering online at zero separate profiling cost.",
+      "prior_art_assessment": "Standard transactional rollback & online adaptive scheduling engineering. Tier 3."
+    }
+  ]
+}

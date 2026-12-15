@@ -1,0 +1,10 @@
+{
+  "checkpoint_name": "v7_string_cipher_dev_seed_7112",
+  "payload_sha256": "71ec53971d7eab7439f535be89052fd41ffb59c85f3c99efbbc823794fee8dde",
+  "payload": {
+    "domain": "string_cipher_dev",
+    "seed": 7112,
+    "rows_written": 168,
+    "lineage_head": "d3ad2b6dfd994dd03416256bf7321217282b2d35f15369e128f925f1b6687d39"
+  }
+}

@@ -1,0 +1,3542 @@
+[
+  {
+    "domain": "string_cipher_dev",
+    "seed": 7101,
+    "r1_inverses_count": 12,
+    "g2_law_compiled_count": 9,
+    "g2_r2_synthesized_count": 3,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "rev",
+        "swapcase"
+      ],
+      "idempotents": [
+        "dedup_adj",
+        "upper"
+      ],
+      "unary_cancellations": [
+        [
+          "rotl1",
+          "rotr1"
+        ],
+        [
+          "rotr1",
+          "rotl1"
+        ],
+        [
+          "shift1",
+          "unshift1"
+        ],
+        [
+          "unshift1",
+          "shift1"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "rotl_k",
+          "rotr_k"
+        ],
+        [
+          "rotr_k",
+          "rotl_k"
+        ],
+        [
+          "twist",
+          "twist"
+        ]
+      ],
+      "identities": [
+        [
+          "caesar",
+          "0"
+        ],
+        [
+          "rotl_k",
+          "0"
+        ],
+        [
+          "rotr_k",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 14
+    },
+    "g4_macros": [
+      "macro2:rotl1(wrap_rev)",
+      "macro2:swapcase(twist)",
+      "macro2:twist(shift1)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G3",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G3",
+    "v6_hardprune_dropped": 2,
+    "g1_disc_ops": 3596,
+    "g2_disc_ops": 3924,
+    "g3_disc_ops": 6140,
+    "g4_disc_ops": 6900,
+    "v6_disc_ops": 10048,
+    "lineage_head_sha256": "9cef213680e373af7235beb2f4b0f039523c84ccbc1733d36e516888bc2a834b"
+  },
+  {
+    "domain": "string_cipher_dev",
+    "seed": 7102,
+    "r1_inverses_count": 12,
+    "g2_law_compiled_count": 9,
+    "g2_r2_synthesized_count": 3,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "rev",
+        "swapcase"
+      ],
+      "idempotents": [
+        "upper"
+      ],
+      "unary_cancellations": [
+        [
+          "rotl1",
+          "rotr1"
+        ],
+        [
+          "rotr1",
+          "rotl1"
+        ],
+        [
+          "shift1",
+          "unshift1"
+        ],
+        [
+          "unshift1",
+          "shift1"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "rotl_k",
+          "rotr_k"
+        ],
+        [
+          "rotr_k",
+          "rotl_k"
+        ],
+        [
+          "twist",
+          "twist"
+        ]
+      ],
+      "identities": [
+        [
+          "caesar",
+          "0"
+        ],
+        [
+          "rotl_k",
+          "0"
+        ],
+        [
+          "rotr_k",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 13
+    },
+    "g4_macros": [
+      "macro2:rotr1(prepend)",
+      "macro2:swapcase(rotl_k)",
+      "macro2:rotl_k(shift1)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G3",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G3",
+    "v6_hardprune_dropped": 2,
+    "g1_disc_ops": 3589,
+    "g2_disc_ops": 3930,
+    "g3_disc_ops": 6247,
+    "g4_disc_ops": 6967,
+    "v6_disc_ops": 9802,
+    "lineage_head_sha256": "a06f7a8e00cdfed2945dd4af7cfb3846f82e563aa3217d6bfd27972b83e02646"
+  },
+  {
+    "domain": "string_cipher_dev",
+    "seed": 7103,
+    "r1_inverses_count": 12,
+    "g2_law_compiled_count": 9,
+    "g2_r2_synthesized_count": 3,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "rev",
+        "swapcase"
+      ],
+      "idempotents": [
+        "dedup_adj",
+        "upper"
+      ],
+      "unary_cancellations": [
+        [
+          "rotl1",
+          "rotr1"
+        ],
+        [
+          "rotr1",
+          "rotl1"
+        ],
+        [
+          "shift1",
+          "unshift1"
+        ],
+        [
+          "unshift1",
+          "shift1"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "rotl_k",
+          "rotr_k"
+        ],
+        [
+          "rotr_k",
+          "rotl_k"
+        ],
+        [
+          "twist",
+          "twist"
+        ]
+      ],
+      "identities": [
+        [
+          "caesar",
+          "0"
+        ],
+        [
+          "rotl_k",
+          "0"
+        ],
+        [
+          "rotr_k",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 14
+    },
+    "g4_macros": [
+      "macro2:rotr1(unshift1)",
+      "macro2:unshift1(rev)",
+      "macro2:rev(unshift1)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G3",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G3",
+    "v6_hardprune_dropped": 1,
+    "g1_disc_ops": 3600,
+    "g2_disc_ops": 3920,
+    "g3_disc_ops": 5501,
+    "g4_disc_ops": 6221,
+    "v6_disc_ops": 7295,
+    "lineage_head_sha256": "716930df8a2889a4c9e76df81bb0d2f524b20d32fa912785ff0b046e9a2ca2de"
+  },
+  {
+    "domain": "string_cipher_dev",
+    "seed": 7104,
+    "r1_inverses_count": 12,
+    "g2_law_compiled_count": 9,
+    "g2_r2_synthesized_count": 3,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "rev",
+        "swapcase"
+      ],
+      "idempotents": [
+        "upper"
+      ],
+      "unary_cancellations": [
+        [
+          "rotl1",
+          "rotr1"
+        ],
+        [
+          "rotr1",
+          "rotl1"
+        ],
+        [
+          "shift1",
+          "unshift1"
+        ],
+        [
+          "unshift1",
+          "shift1"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "rotl_k",
+          "rotr_k"
+        ],
+        [
+          "rotr_k",
+          "rotl_k"
+        ],
+        [
+          "twist",
+          "twist"
+        ]
+      ],
+      "identities": [
+        [
+          "caesar",
+          "0"
+        ],
+        [
+          "rotl_k",
+          "0"
+        ],
+        [
+          "rotr_k",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 13
+    },
+    "g4_macros": [
+      "macro2:rotr1(shift1)",
+      "macro2:shift1(rotr1)",
+      "macro2:rotr1(unshift1)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G3",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G3",
+    "v6_hardprune_dropped": 1,
+    "g1_disc_ops": 3588,
+    "g2_disc_ops": 3924,
+    "g3_disc_ops": 5627,
+    "g4_disc_ops": 6347,
+    "v6_disc_ops": 8052,
+    "lineage_head_sha256": "5b221bdef49eae0f29fdde72681dbcd7a75bb76e4484584d8028cb87eeeaf9dd"
+  },
+  {
+    "domain": "string_cipher_dev",
+    "seed": 7105,
+    "r1_inverses_count": 12,
+    "g2_law_compiled_count": 9,
+    "g2_r2_synthesized_count": 3,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "rev",
+        "swapcase"
+      ],
+      "idempotents": [
+        "dedup_adj",
+        "upper"
+      ],
+      "unary_cancellations": [
+        [
+          "rotl1",
+          "rotr1"
+        ],
+        [
+          "rotr1",
+          "rotl1"
+        ],
+        [
+          "shift1",
+          "unshift1"
+        ],
+        [
+          "unshift1",
+          "shift1"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "rotl_k",
+          "rotr_k"
+        ],
+        [
+          "rotr_k",
+          "rotl_k"
+        ],
+        [
+          "twist",
+          "twist"
+        ]
+      ],
+      "identities": [
+        [
+          "caesar",
+          "0"
+        ],
+        [
+          "rotl_k",
+          "0"
+        ],
+        [
+          "rotr_k",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 14
+    },
+    "g4_macros": [
+      "macro2:rotl1(shift1)",
+      "macro2:prepend(rotl1)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G3",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G3",
+    "v6_hardprune_dropped": 3,
+    "g1_disc_ops": 3595,
+    "g2_disc_ops": 3922,
+    "g3_disc_ops": 6069,
+    "g4_disc_ops": 6549,
+    "v6_disc_ops": 9277,
+    "lineage_head_sha256": "34aa4305b84a3198451eee2f5f919574845b00c704c2734c6f2aad2395aa8f4a"
+  },
+  {
+    "domain": "string_cipher_dev",
+    "seed": 7106,
+    "r1_inverses_count": 12,
+    "g2_law_compiled_count": 9,
+    "g2_r2_synthesized_count": 3,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "rev",
+        "swapcase"
+      ],
+      "idempotents": [
+        "dedup_adj",
+        "upper"
+      ],
+      "unary_cancellations": [
+        [
+          "rotl1",
+          "rotr1"
+        ],
+        [
+          "rotr1",
+          "rotl1"
+        ],
+        [
+          "shift1",
+          "unshift1"
+        ],
+        [
+          "unshift1",
+          "shift1"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "rotl_k",
+          "rotr_k"
+        ],
+        [
+          "rotr_k",
+          "rotl_k"
+        ],
+        [
+          "twist",
+          "twist"
+        ]
+      ],
+      "identities": [
+        [
+          "caesar",
+          "0"
+        ],
+        [
+          "rotl_k",
+          "0"
+        ],
+        [
+          "rotr_k",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 14
+    },
+    "g4_macros": [
+      "macro2:shift1(rotl1)",
+      "macro2:wrap_rev(unshift1)",
+      "macro2:wrap_rev(swapcase)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G3",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G3",
+    "v6_hardprune_dropped": 2,
+    "g1_disc_ops": 3594,
+    "g2_disc_ops": 3920,
+    "g3_disc_ops": 5149,
+    "g4_disc_ops": 5949,
+    "v6_disc_ops": 8538,
+    "lineage_head_sha256": "dfd9d4984b8a2a24c6aaccdeae761ff135fb7a47d98c14aa21f02556fff7cf85"
+  },
+  {
+    "domain": "string_cipher_dev",
+    "seed": 7107,
+    "r1_inverses_count": 12,
+    "g2_law_compiled_count": 9,
+    "g2_r2_synthesized_count": 3,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "rev",
+        "swapcase"
+      ],
+      "idempotents": [
+        "dedup_adj",
+        "upper"
+      ],
+      "unary_cancellations": [
+        [
+          "rotl1",
+          "rotr1"
+        ],
+        [
+          "rotr1",
+          "rotl1"
+        ],
+        [
+          "shift1",
+          "unshift1"
+        ],
+        [
+          "unshift1",
+          "shift1"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "rotl_k",
+          "rotr_k"
+        ],
+        [
+          "rotr_k",
+          "rotl_k"
+        ],
+        [
+          "twist",
+          "twist"
+        ]
+      ],
+      "identities": [
+        [
+          "caesar",
+          "0"
+        ],
+        [
+          "rotl_k",
+          "0"
+        ],
+        [
+          "rotr_k",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 14
+    },
+    "g4_macros": [],
+    "g4_reg_cap": 52,
+    "g5_elected": "G3",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G3",
+    "v6_hardprune_dropped": 2,
+    "g1_disc_ops": 3593,
+    "g2_disc_ops": 3918,
+    "g3_disc_ops": 6176,
+    "g4_disc_ops": 6176,
+    "v6_disc_ops": 10009,
+    "lineage_head_sha256": "dab5d38eeb9ebfdb8834c5c1c5be5572b4d7bb6a51c8514aa7da318752a897df"
+  },
+  {
+    "domain": "string_cipher_dev",
+    "seed": 7108,
+    "r1_inverses_count": 12,
+    "g2_law_compiled_count": 9,
+    "g2_r2_synthesized_count": 3,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "rev",
+        "swapcase"
+      ],
+      "idempotents": [
+        "dedup_adj",
+        "upper"
+      ],
+      "unary_cancellations": [
+        [
+          "rotl1",
+          "rotr1"
+        ],
+        [
+          "rotr1",
+          "rotl1"
+        ],
+        [
+          "shift1",
+          "unshift1"
+        ],
+        [
+          "unshift1",
+          "shift1"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "rotl_k",
+          "rotr_k"
+        ],
+        [
+          "rotr_k",
+          "rotl_k"
+        ],
+        [
+          "twist",
+          "twist"
+        ]
+      ],
+      "identities": [
+        [
+          "caesar",
+          "0"
+        ],
+        [
+          "rotl_k",
+          "0"
+        ],
+        [
+          "rotr_k",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 14
+    },
+    "g4_macros": [
+      "macro2:swapcase(prepend)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G3",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G3",
+    "v6_hardprune_dropped": 3,
+    "g1_disc_ops": 3596,
+    "g2_disc_ops": 3922,
+    "g3_disc_ops": 6418,
+    "g4_disc_ops": 6658,
+    "v6_disc_ops": 9567,
+    "lineage_head_sha256": "952378890ac9a3bedd5aef4b7ebfa2d5ff4f05fb83339ca2cb629fce16d78113"
+  },
+  {
+    "domain": "string_cipher_dev",
+    "seed": 7109,
+    "r1_inverses_count": 12,
+    "g2_law_compiled_count": 9,
+    "g2_r2_synthesized_count": 3,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "rev",
+        "swapcase"
+      ],
+      "idempotents": [
+        "dedup_adj",
+        "upper"
+      ],
+      "unary_cancellations": [
+        [
+          "rotl1",
+          "rotr1"
+        ],
+        [
+          "rotr1",
+          "rotl1"
+        ],
+        [
+          "shift1",
+          "unshift1"
+        ],
+        [
+          "unshift1",
+          "shift1"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "rotl_k",
+          "rotr_k"
+        ],
+        [
+          "rotr_k",
+          "rotl_k"
+        ],
+        [
+          "twist",
+          "twist"
+        ]
+      ],
+      "identities": [
+        [
+          "caesar",
+          "0"
+        ],
+        [
+          "rotl_k",
+          "0"
+        ],
+        [
+          "rotr_k",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 14
+    },
+    "g4_macros": [
+      "macro2:rev(append)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G2",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G2",
+    "v6_hardprune_dropped": 2,
+    "g1_disc_ops": 3593,
+    "g2_disc_ops": 3926,
+    "g3_disc_ops": 6595,
+    "g4_disc_ops": 6835,
+    "v6_disc_ops": 9328,
+    "lineage_head_sha256": "55b00ed455e2d12f48581a7e2ecaa978f390d3b2e6a31dc0cbcb312ccf49e5ef"
+  },
+  {
+    "domain": "string_cipher_dev",
+    "seed": 7110,
+    "r1_inverses_count": 12,
+    "g2_law_compiled_count": 9,
+    "g2_r2_synthesized_count": 3,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "rev",
+        "swapcase"
+      ],
+      "idempotents": [
+        "dedup_adj",
+        "upper"
+      ],
+      "unary_cancellations": [
+        [
+          "rotl1",
+          "rotr1"
+        ],
+        [
+          "rotr1",
+          "rotl1"
+        ],
+        [
+          "shift1",
+          "unshift1"
+        ],
+        [
+          "unshift1",
+          "shift1"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "rotl_k",
+          "rotr_k"
+        ],
+        [
+          "rotr_k",
+          "rotl_k"
+        ],
+        [
+          "twist",
+          "twist"
+        ]
+      ],
+      "identities": [
+        [
+          "caesar",
+          "0"
+        ],
+        [
+          "rotl_k",
+          "0"
+        ],
+        [
+          "rotr_k",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 14
+    },
+    "g4_macros": [
+      "macro2:append(rotl1)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G3",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G3",
+    "v6_hardprune_dropped": 2,
+    "g1_disc_ops": 3604,
+    "g2_disc_ops": 3924,
+    "g3_disc_ops": 5532,
+    "g4_disc_ops": 5772,
+    "v6_disc_ops": 8258,
+    "lineage_head_sha256": "0c36dbac6f44293d9608bc6c63d836c88925b4cbf8b5df1caa18483b54d1f8af"
+  },
+  {
+    "domain": "string_cipher_dev",
+    "seed": 7111,
+    "r1_inverses_count": 12,
+    "g2_law_compiled_count": 9,
+    "g2_r2_synthesized_count": 3,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "rev",
+        "swapcase"
+      ],
+      "idempotents": [
+        "dedup_adj",
+        "upper"
+      ],
+      "unary_cancellations": [
+        [
+          "rotl1",
+          "rotr1"
+        ],
+        [
+          "rotr1",
+          "rotl1"
+        ],
+        [
+          "shift1",
+          "unshift1"
+        ],
+        [
+          "unshift1",
+          "shift1"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "rotl_k",
+          "rotr_k"
+        ],
+        [
+          "rotr_k",
+          "rotl_k"
+        ],
+        [
+          "twist",
+          "twist"
+        ]
+      ],
+      "identities": [
+        [
+          "caesar",
+          "0"
+        ],
+        [
+          "rotl_k",
+          "0"
+        ],
+        [
+          "rotr_k",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 14
+    },
+    "g4_macros": [
+      "macro2:rotl1(append)",
+      "macro2:swapcase(shift1)",
+      "macro2:shift1(rev)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G3",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G3",
+    "v6_hardprune_dropped": 2,
+    "g1_disc_ops": 3599,
+    "g2_disc_ops": 3916,
+    "g3_disc_ops": 5356,
+    "g4_disc_ops": 6076,
+    "v6_disc_ops": 8090,
+    "lineage_head_sha256": "54086e49d6c98a66bdf905fbd3e7c47b654a28d3965eae2f6d99186760705b31"
+  },
+  {
+    "domain": "string_cipher_dev",
+    "seed": 7112,
+    "r1_inverses_count": 12,
+    "g2_law_compiled_count": 9,
+    "g2_r2_synthesized_count": 3,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "rev",
+        "swapcase"
+      ],
+      "idempotents": [
+        "upper"
+      ],
+      "unary_cancellations": [
+        [
+          "rotl1",
+          "rotr1"
+        ],
+        [
+          "rotr1",
+          "rotl1"
+        ],
+        [
+          "shift1",
+          "unshift1"
+        ],
+        [
+          "unshift1",
+          "shift1"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "rotl_k",
+          "rotr_k"
+        ],
+        [
+          "rotr_k",
+          "rotl_k"
+        ],
+        [
+          "twist",
+          "twist"
+        ]
+      ],
+      "identities": [
+        [
+          "caesar",
+          "0"
+        ],
+        [
+          "rotl_k",
+          "0"
+        ],
+        [
+          "rotr_k",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 13
+    },
+    "g4_macros": [
+      "macro2:unshift1(rotr1)",
+      "macro2:swapcase(twist)",
+      "macro2:twist(rotl1)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G3",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G3",
+    "v6_hardprune_dropped": 1,
+    "g1_disc_ops": 3601,
+    "g2_disc_ops": 3922,
+    "g3_disc_ops": 5852,
+    "g4_disc_ops": 6572,
+    "v6_disc_ops": 8825,
+    "lineage_head_sha256": "d3ad2b6dfd994dd03416256bf7321217282b2d35f15369e128f925f1b6687d39"
+  },
+  {
+    "domain": "bitvector_algebra_dev",
+    "seed": 7201,
+    "r1_inverses_count": 13,
+    "g2_law_compiled_count": 13,
+    "g2_r2_synthesized_count": 1,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "bneg",
+        "bnot",
+        "brev",
+        "bswap_nib"
+      ],
+      "idempotents": [
+        "bclamp"
+      ],
+      "unary_cancellations": [
+        [
+          "brotl1",
+          "brotr1"
+        ],
+        [
+          "brotr1",
+          "brotl1"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "badd",
+          "bsub"
+        ],
+        [
+          "baffine",
+          "baffine"
+        ],
+        [
+          "brotl_k",
+          "brotr_k"
+        ],
+        [
+          "brotr_k",
+          "brotl_k"
+        ],
+        [
+          "bscramble",
+          "bscramble"
+        ],
+        [
+          "bsub",
+          "badd"
+        ],
+        [
+          "bxor",
+          "bxor"
+        ]
+      ],
+      "identities": [
+        [
+          "badd",
+          "0"
+        ],
+        [
+          "bor",
+          "0"
+        ],
+        [
+          "brotl_k",
+          "0"
+        ],
+        [
+          "brotr_k",
+          "0"
+        ],
+        [
+          "bsub",
+          "0"
+        ],
+        [
+          "bxor",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 20
+    },
+    "g4_macros": [],
+    "g4_reg_cap": 45,
+    "g5_elected": "G2",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G2",
+    "v6_hardprune_dropped": 6,
+    "g1_disc_ops": 3419,
+    "g2_disc_ops": 2974,
+    "g3_disc_ops": 5974,
+    "g4_disc_ops": 5974,
+    "v6_disc_ops": 9958,
+    "lineage_head_sha256": "ad627ac7242e561a00faa3078b98824b69c7e9e60f3494281926f66c8e1916c0"
+  },
+  {
+    "domain": "bitvector_algebra_dev",
+    "seed": 7202,
+    "r1_inverses_count": 13,
+    "g2_law_compiled_count": 13,
+    "g2_r2_synthesized_count": 1,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "bneg",
+        "bnot",
+        "brev",
+        "bswap_nib"
+      ],
+      "idempotents": [
+        "bclamp"
+      ],
+      "unary_cancellations": [
+        [
+          "brotl1",
+          "brotr1"
+        ],
+        [
+          "brotr1",
+          "brotl1"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "badd",
+          "bsub"
+        ],
+        [
+          "baffine",
+          "baffine"
+        ],
+        [
+          "brotl_k",
+          "brotr_k"
+        ],
+        [
+          "brotr_k",
+          "brotl_k"
+        ],
+        [
+          "bscramble",
+          "bscramble"
+        ],
+        [
+          "bsub",
+          "badd"
+        ],
+        [
+          "bxor",
+          "bxor"
+        ]
+      ],
+      "identities": [
+        [
+          "badd",
+          "0"
+        ],
+        [
+          "bor",
+          "0"
+        ],
+        [
+          "brotl_k",
+          "0"
+        ],
+        [
+          "brotr_k",
+          "0"
+        ],
+        [
+          "bsub",
+          "0"
+        ],
+        [
+          "bxor",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 20
+    },
+    "g4_macros": [
+      "macro2:brotr_k(brotl1)",
+      "macro2:brotl1(bneg)",
+      "macro2:brotr1(brev)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G3",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G3",
+    "v6_hardprune_dropped": 4,
+    "g1_disc_ops": 3418,
+    "g2_disc_ops": 2972,
+    "g3_disc_ops": 4916,
+    "g4_disc_ops": 5636,
+    "v6_disc_ops": 8639,
+    "lineage_head_sha256": "fce35cf4d835597a795c94ba9677b92f7cd0e2b27cd748f1b25be17b1d3f6dce"
+  },
+  {
+    "domain": "bitvector_algebra_dev",
+    "seed": 7203,
+    "r1_inverses_count": 13,
+    "g2_law_compiled_count": 13,
+    "g2_r2_synthesized_count": 1,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "bneg",
+        "bnot",
+        "brev",
+        "bswap_nib"
+      ],
+      "idempotents": [
+        "bclamp"
+      ],
+      "unary_cancellations": [
+        [
+          "brotl1",
+          "brotr1"
+        ],
+        [
+          "brotr1",
+          "brotl1"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "badd",
+          "bsub"
+        ],
+        [
+          "baffine",
+          "baffine"
+        ],
+        [
+          "brotl_k",
+          "brotr_k"
+        ],
+        [
+          "brotr_k",
+          "brotl_k"
+        ],
+        [
+          "bscramble",
+          "bscramble"
+        ],
+        [
+          "bsub",
+          "badd"
+        ],
+        [
+          "bxor",
+          "bxor"
+        ]
+      ],
+      "identities": [
+        [
+          "badd",
+          "0"
+        ],
+        [
+          "bor",
+          "0"
+        ],
+        [
+          "brotl_k",
+          "0"
+        ],
+        [
+          "brotr_k",
+          "0"
+        ],
+        [
+          "bsub",
+          "0"
+        ],
+        [
+          "bxor",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 20
+    },
+    "g4_macros": [
+      "macro2:badd(brotr1)",
+      "macro2:bscramble(brotr1)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G3",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G3",
+    "v6_hardprune_dropped": 5,
+    "g1_disc_ops": 3437,
+    "g2_disc_ops": 2996,
+    "g3_disc_ops": 5000,
+    "g4_disc_ops": 5480,
+    "v6_disc_ops": 8840,
+    "lineage_head_sha256": "2e2c702e1d69d283cf6fa37a79675ee592fea39f3e928e7a0a0095f00d452272"
+  },
+  {
+    "domain": "bitvector_algebra_dev",
+    "seed": 7204,
+    "r1_inverses_count": 13,
+    "g2_law_compiled_count": 13,
+    "g2_r2_synthesized_count": 1,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "bneg",
+        "bnot",
+        "brev",
+        "bswap_nib"
+      ],
+      "idempotents": [
+        "bclamp"
+      ],
+      "unary_cancellations": [
+        [
+          "brotl1",
+          "brotr1"
+        ],
+        [
+          "brotr1",
+          "brotl1"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "badd",
+          "bsub"
+        ],
+        [
+          "baffine",
+          "baffine"
+        ],
+        [
+          "brotl_k",
+          "brotr_k"
+        ],
+        [
+          "brotr_k",
+          "brotl_k"
+        ],
+        [
+          "bscramble",
+          "bscramble"
+        ],
+        [
+          "bsub",
+          "badd"
+        ],
+        [
+          "bxor",
+          "bxor"
+        ]
+      ],
+      "identities": [
+        [
+          "badd",
+          "0"
+        ],
+        [
+          "bor",
+          "0"
+        ],
+        [
+          "brotl_k",
+          "0"
+        ],
+        [
+          "brotr_k",
+          "0"
+        ],
+        [
+          "bsub",
+          "0"
+        ],
+        [
+          "bxor",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 20
+    },
+    "g4_macros": [
+      "macro2:bneg(brotr1)",
+      "macro2:bsub(brotr1)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G4",
+    "g5_rollback": "NONE",
+    "v6_hardprune_dropped": 5,
+    "g1_disc_ops": 3400,
+    "g2_disc_ops": 2976,
+    "g3_disc_ops": 5249,
+    "g4_disc_ops": 5729,
+    "v6_disc_ops": 8926,
+    "lineage_head_sha256": "1a07c7a8535dd542b0dbea9041e20cad6270aaaca6b394404596727fd3fd75c5"
+  },
+  {
+    "domain": "bitvector_algebra_dev",
+    "seed": 7205,
+    "r1_inverses_count": 13,
+    "g2_law_compiled_count": 13,
+    "g2_r2_synthesized_count": 1,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "bneg",
+        "bnot",
+        "brev",
+        "bswap_nib"
+      ],
+      "idempotents": [
+        "bclamp"
+      ],
+      "unary_cancellations": [
+        [
+          "brotl1",
+          "brotr1"
+        ],
+        [
+          "brotr1",
+          "brotl1"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "badd",
+          "bsub"
+        ],
+        [
+          "baffine",
+          "baffine"
+        ],
+        [
+          "brotl_k",
+          "brotr_k"
+        ],
+        [
+          "brotr_k",
+          "brotl_k"
+        ],
+        [
+          "bscramble",
+          "bscramble"
+        ],
+        [
+          "bsub",
+          "badd"
+        ],
+        [
+          "bxor",
+          "bxor"
+        ]
+      ],
+      "identities": [
+        [
+          "badd",
+          "0"
+        ],
+        [
+          "bor",
+          "0"
+        ],
+        [
+          "brotl_k",
+          "0"
+        ],
+        [
+          "brotr_k",
+          "0"
+        ],
+        [
+          "bsub",
+          "0"
+        ],
+        [
+          "bxor",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 20
+    },
+    "g4_macros": [
+      "macro2:bnib_add(brotl1)",
+      "macro2:bnib_add(brev)",
+      "macro2:brev(badd)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G2",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G2",
+    "v6_hardprune_dropped": 6,
+    "g1_disc_ops": 3417,
+    "g2_disc_ops": 3440,
+    "g3_disc_ops": 5991,
+    "g4_disc_ops": 6791,
+    "v6_disc_ops": 9927,
+    "lineage_head_sha256": "1a814fcef4f5e8118599f52add992ed7310c97bea1c4be7458e895dc8a6fe3d2"
+  },
+  {
+    "domain": "bitvector_algebra_dev",
+    "seed": 7206,
+    "r1_inverses_count": 13,
+    "g2_law_compiled_count": 13,
+    "g2_r2_synthesized_count": 1,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "bneg",
+        "bnot",
+        "brev",
+        "bswap_nib"
+      ],
+      "idempotents": [
+        "bclamp"
+      ],
+      "unary_cancellations": [
+        [
+          "brotl1",
+          "brotr1"
+        ],
+        [
+          "brotr1",
+          "brotl1"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "badd",
+          "bsub"
+        ],
+        [
+          "baffine",
+          "baffine"
+        ],
+        [
+          "brotl_k",
+          "brotr_k"
+        ],
+        [
+          "brotr_k",
+          "brotl_k"
+        ],
+        [
+          "bscramble",
+          "bscramble"
+        ],
+        [
+          "bsub",
+          "badd"
+        ],
+        [
+          "bxor",
+          "bxor"
+        ]
+      ],
+      "identities": [
+        [
+          "badd",
+          "0"
+        ],
+        [
+          "bor",
+          "0"
+        ],
+        [
+          "brotl_k",
+          "0"
+        ],
+        [
+          "brotr_k",
+          "0"
+        ],
+        [
+          "bsub",
+          "0"
+        ],
+        [
+          "bxor",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 20
+    },
+    "g4_macros": [
+      "macro2:bnib_add(bnot)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G2",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G2",
+    "v6_hardprune_dropped": 5,
+    "g1_disc_ops": 3423,
+    "g2_disc_ops": 2978,
+    "g3_disc_ops": 5862,
+    "g4_disc_ops": 6142,
+    "v6_disc_ops": 9787,
+    "lineage_head_sha256": "f3aa7361a7525573a665f9c732d6c3ada65936eefd33cc3b68fe3627af911a6c"
+  },
+  {
+    "domain": "bitvector_algebra_dev",
+    "seed": 7207,
+    "r1_inverses_count": 13,
+    "g2_law_compiled_count": 13,
+    "g2_r2_synthesized_count": 1,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "bneg",
+        "bnot",
+        "brev",
+        "bswap_nib"
+      ],
+      "idempotents": [
+        "bclamp"
+      ],
+      "unary_cancellations": [
+        [
+          "brotl1",
+          "brotr1"
+        ],
+        [
+          "brotr1",
+          "brotl1"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "badd",
+          "bsub"
+        ],
+        [
+          "baffine",
+          "baffine"
+        ],
+        [
+          "brotl_k",
+          "brotr_k"
+        ],
+        [
+          "brotr_k",
+          "brotl_k"
+        ],
+        [
+          "bscramble",
+          "bscramble"
+        ],
+        [
+          "bsub",
+          "badd"
+        ],
+        [
+          "bxor",
+          "bxor"
+        ]
+      ],
+      "identities": [
+        [
+          "badd",
+          "0"
+        ],
+        [
+          "bor",
+          "0"
+        ],
+        [
+          "brotl_k",
+          "0"
+        ],
+        [
+          "brotr_k",
+          "0"
+        ],
+        [
+          "bsub",
+          "0"
+        ],
+        [
+          "bxor",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 20
+    },
+    "g4_macros": [
+      "macro2:bxor(brotl1)",
+      "macro2:bscramble(bnot)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G4",
+    "g5_rollback": "NONE",
+    "v6_hardprune_dropped": 5,
+    "g1_disc_ops": 3433,
+    "g2_disc_ops": 3004,
+    "g3_disc_ops": 5000,
+    "g4_disc_ops": 5480,
+    "v6_disc_ops": 9080,
+    "lineage_head_sha256": "02543dad3bdb41879976ddfc7c8647d3adb487e4098f7c8fae6ead5c89528fb0"
+  },
+  {
+    "domain": "bitvector_algebra_dev",
+    "seed": 7208,
+    "r1_inverses_count": 13,
+    "g2_law_compiled_count": 13,
+    "g2_r2_synthesized_count": 1,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "bneg",
+        "bnot",
+        "brev",
+        "bswap_nib"
+      ],
+      "idempotents": [
+        "bclamp"
+      ],
+      "unary_cancellations": [
+        [
+          "brotl1",
+          "brotr1"
+        ],
+        [
+          "brotr1",
+          "brotl1"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "badd",
+          "bsub"
+        ],
+        [
+          "baffine",
+          "baffine"
+        ],
+        [
+          "brotl_k",
+          "brotr_k"
+        ],
+        [
+          "brotr_k",
+          "brotl_k"
+        ],
+        [
+          "bscramble",
+          "bscramble"
+        ],
+        [
+          "bsub",
+          "badd"
+        ],
+        [
+          "bxor",
+          "bxor"
+        ]
+      ],
+      "identities": [
+        [
+          "badd",
+          "0"
+        ],
+        [
+          "bor",
+          "0"
+        ],
+        [
+          "brotl_k",
+          "0"
+        ],
+        [
+          "brotr_k",
+          "0"
+        ],
+        [
+          "bsub",
+          "0"
+        ],
+        [
+          "bxor",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 20
+    },
+    "g4_macros": [
+      "macro2:brotr_k(bnot)",
+      "macro2:bnot(brotl1)",
+      "macro2:brotr_k(bswap_nib)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G3",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G3",
+    "v6_hardprune_dropped": 5,
+    "g1_disc_ops": 3422,
+    "g2_disc_ops": 2962,
+    "g3_disc_ops": 5103,
+    "g4_disc_ops": 5823,
+    "v6_disc_ops": 8448,
+    "lineage_head_sha256": "31bf94d55eae899e1cf192537e98f3ad5ac98b4ad33b0781fab43b2fc1528fdd"
+  },
+  {
+    "domain": "bitvector_algebra_dev",
+    "seed": 7209,
+    "r1_inverses_count": 13,
+    "g2_law_compiled_count": 13,
+    "g2_r2_synthesized_count": 1,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "bneg",
+        "bnot",
+        "brev",
+        "bswap_nib"
+      ],
+      "idempotents": [
+        "bclamp"
+      ],
+      "unary_cancellations": [
+        [
+          "brotl1",
+          "brotr1"
+        ],
+        [
+          "brotr1",
+          "brotl1"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "badd",
+          "bsub"
+        ],
+        [
+          "baffine",
+          "baffine"
+        ],
+        [
+          "brotl_k",
+          "brotr_k"
+        ],
+        [
+          "brotr_k",
+          "brotl_k"
+        ],
+        [
+          "bscramble",
+          "bscramble"
+        ],
+        [
+          "bsub",
+          "badd"
+        ],
+        [
+          "bxor",
+          "bxor"
+        ]
+      ],
+      "identities": [
+        [
+          "badd",
+          "0"
+        ],
+        [
+          "bor",
+          "0"
+        ],
+        [
+          "brotl_k",
+          "0"
+        ],
+        [
+          "brotr_k",
+          "0"
+        ],
+        [
+          "bsub",
+          "0"
+        ],
+        [
+          "bxor",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 20
+    },
+    "g4_macros": [],
+    "g4_reg_cap": 45,
+    "g5_elected": "G2",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G2",
+    "v6_hardprune_dropped": 5,
+    "g1_disc_ops": 3411,
+    "g2_disc_ops": 3000,
+    "g3_disc_ops": 6000,
+    "g4_disc_ops": 6000,
+    "v6_disc_ops": 9777,
+    "lineage_head_sha256": "ba285cef4ba056dc74928ed980a5314f26c1046f07449d0901f5e84a7e267261"
+  },
+  {
+    "domain": "bitvector_algebra_dev",
+    "seed": 7210,
+    "r1_inverses_count": 13,
+    "g2_law_compiled_count": 13,
+    "g2_r2_synthesized_count": 1,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "bneg",
+        "bnot",
+        "brev",
+        "bswap_nib"
+      ],
+      "idempotents": [
+        "bclamp"
+      ],
+      "unary_cancellations": [
+        [
+          "brotl1",
+          "brotr1"
+        ],
+        [
+          "brotr1",
+          "brotl1"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "badd",
+          "bsub"
+        ],
+        [
+          "baffine",
+          "baffine"
+        ],
+        [
+          "brotl_k",
+          "brotr_k"
+        ],
+        [
+          "brotr_k",
+          "brotl_k"
+        ],
+        [
+          "bscramble",
+          "bscramble"
+        ],
+        [
+          "bsub",
+          "badd"
+        ],
+        [
+          "bxor",
+          "bxor"
+        ]
+      ],
+      "identities": [
+        [
+          "badd",
+          "0"
+        ],
+        [
+          "bor",
+          "0"
+        ],
+        [
+          "brotl_k",
+          "0"
+        ],
+        [
+          "brotr_k",
+          "0"
+        ],
+        [
+          "bsub",
+          "0"
+        ],
+        [
+          "bxor",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 20
+    },
+    "g4_macros": [
+      "macro2:brotr_k(brev)",
+      "macro2:brev(brotl1)",
+      "macro2:bnib_add(bnot)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G3",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G3",
+    "v6_hardprune_dropped": 6,
+    "g1_disc_ops": 3406,
+    "g2_disc_ops": 2968,
+    "g3_disc_ops": 5082,
+    "g4_disc_ops": 5842,
+    "v6_disc_ops": 9342,
+    "lineage_head_sha256": "7213baac2e383f5cfc0ed7e1e56a625d1e6f54e558ae5864e679450e5f450f63"
+  },
+  {
+    "domain": "bitvector_algebra_dev",
+    "seed": 7211,
+    "r1_inverses_count": 13,
+    "g2_law_compiled_count": 13,
+    "g2_r2_synthesized_count": 1,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "bneg",
+        "bnot",
+        "brev",
+        "bswap_nib"
+      ],
+      "idempotents": [
+        "bclamp"
+      ],
+      "unary_cancellations": [
+        [
+          "brotl1",
+          "brotr1"
+        ],
+        [
+          "brotr1",
+          "brotl1"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "badd",
+          "bsub"
+        ],
+        [
+          "baffine",
+          "baffine"
+        ],
+        [
+          "brotl_k",
+          "brotr_k"
+        ],
+        [
+          "brotr_k",
+          "brotl_k"
+        ],
+        [
+          "bscramble",
+          "bscramble"
+        ],
+        [
+          "bsub",
+          "badd"
+        ],
+        [
+          "bxor",
+          "bxor"
+        ]
+      ],
+      "identities": [
+        [
+          "badd",
+          "0"
+        ],
+        [
+          "bor",
+          "0"
+        ],
+        [
+          "brotl_k",
+          "0"
+        ],
+        [
+          "brotr_k",
+          "0"
+        ],
+        [
+          "bsub",
+          "0"
+        ],
+        [
+          "bxor",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 20
+    },
+    "g4_macros": [
+      "macro2:badd(brev)",
+      "macro2:brev(bneg)",
+      "macro2:bnib_add(bnot)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G3",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G3",
+    "v6_hardprune_dropped": 5,
+    "g1_disc_ops": 3409,
+    "g2_disc_ops": 2982,
+    "g3_disc_ops": 5452,
+    "g4_disc_ops": 6212,
+    "v6_disc_ops": 8898,
+    "lineage_head_sha256": "ac27b667e5885a057760fc96a1715d548572e779e789227385fc98fb8bdc39cc"
+  },
+  {
+    "domain": "bitvector_algebra_dev",
+    "seed": 7212,
+    "r1_inverses_count": 12,
+    "g2_law_compiled_count": 13,
+    "g2_r2_synthesized_count": 1,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "bneg",
+        "bnot",
+        "brev",
+        "bswap_nib"
+      ],
+      "idempotents": [
+        "bclamp"
+      ],
+      "unary_cancellations": [
+        [
+          "brotl1",
+          "brotr1"
+        ],
+        [
+          "brotr1",
+          "brotl1"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "badd",
+          "bsub"
+        ],
+        [
+          "baffine",
+          "baffine"
+        ],
+        [
+          "brotl_k",
+          "brotr_k"
+        ],
+        [
+          "brotr_k",
+          "brotl_k"
+        ],
+        [
+          "bscramble",
+          "bscramble"
+        ],
+        [
+          "bsub",
+          "badd"
+        ],
+        [
+          "bxor",
+          "bxor"
+        ]
+      ],
+      "identities": [
+        [
+          "badd",
+          "0"
+        ],
+        [
+          "bor",
+          "0"
+        ],
+        [
+          "brotl_k",
+          "0"
+        ],
+        [
+          "brotr_k",
+          "0"
+        ],
+        [
+          "bsub",
+          "0"
+        ],
+        [
+          "bxor",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 20
+    },
+    "g4_macros": [
+      "macro2:brotr_k(brev)",
+      "macro2:brev(brotr1)",
+      "macro2:brotl1(brev)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G2",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G2",
+    "v6_hardprune_dropped": 5,
+    "g1_disc_ops": 3248,
+    "g2_disc_ops": 2984,
+    "g3_disc_ops": 5263,
+    "g4_disc_ops": 5983,
+    "v6_disc_ops": 9138,
+    "lineage_head_sha256": "508aa20abc9a3432d892c943697750d9e6366a309247066da81ccb1b1f444ce9"
+  },
+  {
+    "domain": "graph_state_dev",
+    "seed": 7301,
+    "r1_inverses_count": 15,
+    "g2_law_compiled_count": 15,
+    "g2_r2_synthesized_count": 1,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "flip_ends",
+        "invert_mod",
+        "swap_01",
+        "swap_23"
+      ],
+      "idempotents": [
+        "clamp7",
+        "zero_node0"
+      ],
+      "unary_cancellations": [
+        [
+          "cycle_l",
+          "cycle_r"
+        ],
+        [
+          "cycle_r",
+          "cycle_l"
+        ],
+        [
+          "dec_all",
+          "inc_all"
+        ],
+        [
+          "inc_all",
+          "dec_all"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "add_k",
+          "sub_k"
+        ],
+        [
+          "phase_shift",
+          "phase_shift"
+        ],
+        [
+          "rot_k",
+          "unrot_k"
+        ],
+        [
+          "sub_k",
+          "add_k"
+        ],
+        [
+          "twist_graph",
+          "twist_graph"
+        ],
+        [
+          "unrot_k",
+          "rot_k"
+        ],
+        [
+          "xor_k",
+          "xor_k"
+        ]
+      ],
+      "identities": [
+        [
+          "add_k",
+          "0"
+        ],
+        [
+          "rot_k",
+          "0"
+        ],
+        [
+          "rot_k",
+          "5"
+        ],
+        [
+          "sub_k",
+          "0"
+        ],
+        [
+          "unrot_k",
+          "0"
+        ],
+        [
+          "unrot_k",
+          "5"
+        ],
+        [
+          "xor_k",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 24
+    },
+    "g4_macros": [
+      "macro2:flip_ends(swap_01)",
+      "macro2:swap_01(cycle_l)",
+      "macro2:cycle_l(swap_23)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G3",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G3",
+    "v6_hardprune_dropped": 6,
+    "g1_disc_ops": 3950,
+    "g2_disc_ops": 3412,
+    "g3_disc_ops": 6003,
+    "g4_disc_ops": 6723,
+    "v6_disc_ops": 8979,
+    "lineage_head_sha256": "4e824eba43db49dd94fd4ba9c01c73152cd023baa210e603483e32e17b2ddd1d"
+  },
+  {
+    "domain": "graph_state_dev",
+    "seed": 7302,
+    "r1_inverses_count": 15,
+    "g2_law_compiled_count": 15,
+    "g2_r2_synthesized_count": 1,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "flip_ends",
+        "invert_mod",
+        "swap_01",
+        "swap_23"
+      ],
+      "idempotents": [
+        "clamp7",
+        "zero_node0"
+      ],
+      "unary_cancellations": [
+        [
+          "cycle_l",
+          "cycle_r"
+        ],
+        [
+          "cycle_r",
+          "cycle_l"
+        ],
+        [
+          "dec_all",
+          "inc_all"
+        ],
+        [
+          "inc_all",
+          "dec_all"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "add_k",
+          "sub_k"
+        ],
+        [
+          "phase_shift",
+          "phase_shift"
+        ],
+        [
+          "rot_k",
+          "unrot_k"
+        ],
+        [
+          "sub_k",
+          "add_k"
+        ],
+        [
+          "twist_graph",
+          "twist_graph"
+        ],
+        [
+          "unrot_k",
+          "rot_k"
+        ],
+        [
+          "xor_k",
+          "xor_k"
+        ]
+      ],
+      "identities": [
+        [
+          "add_k",
+          "0"
+        ],
+        [
+          "rot_k",
+          "0"
+        ],
+        [
+          "rot_k",
+          "5"
+        ],
+        [
+          "sub_k",
+          "0"
+        ],
+        [
+          "unrot_k",
+          "0"
+        ],
+        [
+          "unrot_k",
+          "5"
+        ],
+        [
+          "xor_k",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 24
+    },
+    "g4_macros": [
+      "macro2:rot_k(invert_mod)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G3",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G3",
+    "v6_hardprune_dropped": 5,
+    "g1_disc_ops": 3958,
+    "g2_disc_ops": 3408,
+    "g3_disc_ops": 5840,
+    "g4_disc_ops": 6080,
+    "v6_disc_ops": 8221,
+    "lineage_head_sha256": "41e470ce8e8d81b9bf670dd9ad0837a8e072bf26fd536124da7b54e12f4637f6"
+  },
+  {
+    "domain": "graph_state_dev",
+    "seed": 7303,
+    "r1_inverses_count": 15,
+    "g2_law_compiled_count": 15,
+    "g2_r2_synthesized_count": 1,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "flip_ends",
+        "invert_mod",
+        "swap_01",
+        "swap_23"
+      ],
+      "idempotents": [
+        "clamp7",
+        "zero_node0"
+      ],
+      "unary_cancellations": [
+        [
+          "cycle_l",
+          "cycle_r"
+        ],
+        [
+          "cycle_r",
+          "cycle_l"
+        ],
+        [
+          "dec_all",
+          "inc_all"
+        ],
+        [
+          "inc_all",
+          "dec_all"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "add_k",
+          "sub_k"
+        ],
+        [
+          "phase_shift",
+          "phase_shift"
+        ],
+        [
+          "rot_k",
+          "unrot_k"
+        ],
+        [
+          "sub_k",
+          "add_k"
+        ],
+        [
+          "twist_graph",
+          "twist_graph"
+        ],
+        [
+          "unrot_k",
+          "rot_k"
+        ],
+        [
+          "xor_k",
+          "xor_k"
+        ]
+      ],
+      "identities": [
+        [
+          "add_k",
+          "0"
+        ],
+        [
+          "rot_k",
+          "0"
+        ],
+        [
+          "rot_k",
+          "5"
+        ],
+        [
+          "sub_k",
+          "0"
+        ],
+        [
+          "unrot_k",
+          "0"
+        ],
+        [
+          "unrot_k",
+          "5"
+        ],
+        [
+          "xor_k",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 24
+    },
+    "g4_macros": [
+      "macro2:flip_ends(phase_shift)",
+      "macro2:phase_shift(cycle_l)",
+      "macro2:cycle_l(swap_01)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G3",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G3",
+    "v6_hardprune_dropped": 5,
+    "g1_disc_ops": 4517,
+    "g2_disc_ops": 3432,
+    "g3_disc_ops": 4492,
+    "g4_disc_ops": 5212,
+    "v6_disc_ops": 7181,
+    "lineage_head_sha256": "3579f328c77b37ef8e7bcbaba02a3dc65642b5d66b3d0f7410ba39b5431b5590"
+  },
+  {
+    "domain": "graph_state_dev",
+    "seed": 7304,
+    "r1_inverses_count": 15,
+    "g2_law_compiled_count": 15,
+    "g2_r2_synthesized_count": 1,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "flip_ends",
+        "invert_mod",
+        "swap_01",
+        "swap_23"
+      ],
+      "idempotents": [
+        "clamp7",
+        "zero_node0"
+      ],
+      "unary_cancellations": [
+        [
+          "cycle_l",
+          "cycle_r"
+        ],
+        [
+          "cycle_r",
+          "cycle_l"
+        ],
+        [
+          "dec_all",
+          "inc_all"
+        ],
+        [
+          "inc_all",
+          "dec_all"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "add_k",
+          "sub_k"
+        ],
+        [
+          "phase_shift",
+          "phase_shift"
+        ],
+        [
+          "rot_k",
+          "unrot_k"
+        ],
+        [
+          "sub_k",
+          "add_k"
+        ],
+        [
+          "twist_graph",
+          "twist_graph"
+        ],
+        [
+          "unrot_k",
+          "rot_k"
+        ],
+        [
+          "xor_k",
+          "xor_k"
+        ]
+      ],
+      "identities": [
+        [
+          "add_k",
+          "0"
+        ],
+        [
+          "rot_k",
+          "0"
+        ],
+        [
+          "rot_k",
+          "5"
+        ],
+        [
+          "sub_k",
+          "0"
+        ],
+        [
+          "unrot_k",
+          "0"
+        ],
+        [
+          "unrot_k",
+          "5"
+        ],
+        [
+          "xor_k",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 24
+    },
+    "g4_macros": [
+      "macro2:xor_k(cycle_r)",
+      "macro2:cycle_r(invert_mod)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G2",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G2",
+    "v6_hardprune_dropped": 5,
+    "g1_disc_ops": 3951,
+    "g2_disc_ops": 3408,
+    "g3_disc_ops": 6024,
+    "g4_disc_ops": 6504,
+    "v6_disc_ops": 8963,
+    "lineage_head_sha256": "6970e0c416b48b7038f1af90265f2f9973d27391b52222653f280c97516c6423"
+  },
+  {
+    "domain": "graph_state_dev",
+    "seed": 7305,
+    "r1_inverses_count": 15,
+    "g2_law_compiled_count": 15,
+    "g2_r2_synthesized_count": 1,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "flip_ends",
+        "invert_mod",
+        "swap_01",
+        "swap_23"
+      ],
+      "idempotents": [
+        "clamp7",
+        "zero_node0"
+      ],
+      "unary_cancellations": [
+        [
+          "cycle_l",
+          "cycle_r"
+        ],
+        [
+          "cycle_r",
+          "cycle_l"
+        ],
+        [
+          "dec_all",
+          "inc_all"
+        ],
+        [
+          "inc_all",
+          "dec_all"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "add_k",
+          "sub_k"
+        ],
+        [
+          "phase_shift",
+          "phase_shift"
+        ],
+        [
+          "rot_k",
+          "unrot_k"
+        ],
+        [
+          "sub_k",
+          "add_k"
+        ],
+        [
+          "twist_graph",
+          "twist_graph"
+        ],
+        [
+          "unrot_k",
+          "rot_k"
+        ],
+        [
+          "xor_k",
+          "xor_k"
+        ]
+      ],
+      "identities": [
+        [
+          "add_k",
+          "0"
+        ],
+        [
+          "rot_k",
+          "0"
+        ],
+        [
+          "rot_k",
+          "5"
+        ],
+        [
+          "sub_k",
+          "0"
+        ],
+        [
+          "unrot_k",
+          "0"
+        ],
+        [
+          "unrot_k",
+          "5"
+        ],
+        [
+          "xor_k",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 24
+    },
+    "g4_macros": [
+      "macro2:add_k(flip_ends)",
+      "macro2:rot_k(swap_23)",
+      "macro2:swap_23(invert_mod)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G3",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G3",
+    "v6_hardprune_dropped": 4,
+    "g1_disc_ops": 3992,
+    "g2_disc_ops": 3424,
+    "g3_disc_ops": 5178,
+    "g4_disc_ops": 5898,
+    "v6_disc_ops": 8097,
+    "lineage_head_sha256": "4330bb03d5fc7216bd8dff0e40323b7e7a93f16a28a13f1fef8a041fa4554aca"
+  },
+  {
+    "domain": "graph_state_dev",
+    "seed": 7306,
+    "r1_inverses_count": 15,
+    "g2_law_compiled_count": 15,
+    "g2_r2_synthesized_count": 1,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "flip_ends",
+        "invert_mod",
+        "swap_01",
+        "swap_23"
+      ],
+      "idempotents": [
+        "clamp7",
+        "zero_node0"
+      ],
+      "unary_cancellations": [
+        [
+          "cycle_l",
+          "cycle_r"
+        ],
+        [
+          "cycle_r",
+          "cycle_l"
+        ],
+        [
+          "dec_all",
+          "inc_all"
+        ],
+        [
+          "inc_all",
+          "dec_all"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "add_k",
+          "sub_k"
+        ],
+        [
+          "phase_shift",
+          "phase_shift"
+        ],
+        [
+          "rot_k",
+          "unrot_k"
+        ],
+        [
+          "sub_k",
+          "add_k"
+        ],
+        [
+          "twist_graph",
+          "twist_graph"
+        ],
+        [
+          "unrot_k",
+          "rot_k"
+        ],
+        [
+          "xor_k",
+          "xor_k"
+        ]
+      ],
+      "identities": [
+        [
+          "add_k",
+          "0"
+        ],
+        [
+          "rot_k",
+          "0"
+        ],
+        [
+          "rot_k",
+          "5"
+        ],
+        [
+          "sub_k",
+          "0"
+        ],
+        [
+          "unrot_k",
+          "0"
+        ],
+        [
+          "unrot_k",
+          "5"
+        ],
+        [
+          "xor_k",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 24
+    },
+    "g4_macros": [
+      "macro2:twist_graph(dec_all)",
+      "macro2:edge_add(inc_all)",
+      "macro2:inc_all(invert_mod)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G2",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G2",
+    "v6_hardprune_dropped": 4,
+    "g1_disc_ops": 3996,
+    "g2_disc_ops": 3422,
+    "g3_disc_ops": 5745,
+    "g4_disc_ops": 6505,
+    "v6_disc_ops": 8742,
+    "lineage_head_sha256": "7cec9c78ec3f29e94bdf6aad81038af50047f9b9add68ec07e853ca00fc98d8d"
+  },
+  {
+    "domain": "graph_state_dev",
+    "seed": 7307,
+    "r1_inverses_count": 15,
+    "g2_law_compiled_count": 15,
+    "g2_r2_synthesized_count": 1,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "flip_ends",
+        "invert_mod",
+        "swap_01",
+        "swap_23"
+      ],
+      "idempotents": [
+        "clamp7",
+        "zero_node0"
+      ],
+      "unary_cancellations": [
+        [
+          "cycle_l",
+          "cycle_r"
+        ],
+        [
+          "cycle_r",
+          "cycle_l"
+        ],
+        [
+          "dec_all",
+          "inc_all"
+        ],
+        [
+          "inc_all",
+          "dec_all"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "add_k",
+          "sub_k"
+        ],
+        [
+          "phase_shift",
+          "phase_shift"
+        ],
+        [
+          "rot_k",
+          "unrot_k"
+        ],
+        [
+          "sub_k",
+          "add_k"
+        ],
+        [
+          "twist_graph",
+          "twist_graph"
+        ],
+        [
+          "unrot_k",
+          "rot_k"
+        ],
+        [
+          "xor_k",
+          "xor_k"
+        ]
+      ],
+      "identities": [
+        [
+          "add_k",
+          "0"
+        ],
+        [
+          "rot_k",
+          "0"
+        ],
+        [
+          "rot_k",
+          "5"
+        ],
+        [
+          "sub_k",
+          "0"
+        ],
+        [
+          "unrot_k",
+          "0"
+        ],
+        [
+          "unrot_k",
+          "5"
+        ],
+        [
+          "xor_k",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 24
+    },
+    "g4_macros": [
+      "macro2:invert_mod(cycle_r)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G2",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G2",
+    "v6_hardprune_dropped": 6,
+    "g1_disc_ops": 3961,
+    "g2_disc_ops": 3818,
+    "g3_disc_ops": 6188,
+    "g4_disc_ops": 6428,
+    "v6_disc_ops": 8916,
+    "lineage_head_sha256": "76a809b88f54375592c73c5b961d1978e221b74811627c842653511b9e64930f"
+  },
+  {
+    "domain": "graph_state_dev",
+    "seed": 7308,
+    "r1_inverses_count": 15,
+    "g2_law_compiled_count": 15,
+    "g2_r2_synthesized_count": 1,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "flip_ends",
+        "invert_mod",
+        "swap_01",
+        "swap_23"
+      ],
+      "idempotents": [
+        "clamp7",
+        "zero_node0"
+      ],
+      "unary_cancellations": [
+        [
+          "cycle_l",
+          "cycle_r"
+        ],
+        [
+          "cycle_r",
+          "cycle_l"
+        ],
+        [
+          "dec_all",
+          "inc_all"
+        ],
+        [
+          "inc_all",
+          "dec_all"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "add_k",
+          "sub_k"
+        ],
+        [
+          "phase_shift",
+          "phase_shift"
+        ],
+        [
+          "rot_k",
+          "unrot_k"
+        ],
+        [
+          "sub_k",
+          "add_k"
+        ],
+        [
+          "twist_graph",
+          "twist_graph"
+        ],
+        [
+          "unrot_k",
+          "rot_k"
+        ],
+        [
+          "xor_k",
+          "xor_k"
+        ]
+      ],
+      "identities": [
+        [
+          "add_k",
+          "0"
+        ],
+        [
+          "rot_k",
+          "0"
+        ],
+        [
+          "rot_k",
+          "5"
+        ],
+        [
+          "sub_k",
+          "0"
+        ],
+        [
+          "unrot_k",
+          "0"
+        ],
+        [
+          "unrot_k",
+          "5"
+        ],
+        [
+          "xor_k",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 24
+    },
+    "g4_macros": [
+      "macro2:phase_shift(cycle_r)",
+      "macro2:cycle_r(swap_01)",
+      "macro2:phase_shift(inc_all)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G3",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G3",
+    "v6_hardprune_dropped": 5,
+    "g1_disc_ops": 3960,
+    "g2_disc_ops": 3390,
+    "g3_disc_ops": 5659,
+    "g4_disc_ops": 6379,
+    "v6_disc_ops": 9479,
+    "lineage_head_sha256": "d552b1dfdc73ea05e626187ed22184afd782841b29208077fcb22c49bada2c44"
+  },
+  {
+    "domain": "graph_state_dev",
+    "seed": 7309,
+    "r1_inverses_count": 15,
+    "g2_law_compiled_count": 15,
+    "g2_r2_synthesized_count": 1,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "flip_ends",
+        "invert_mod",
+        "swap_01",
+        "swap_23"
+      ],
+      "idempotents": [
+        "clamp7",
+        "zero_node0"
+      ],
+      "unary_cancellations": [
+        [
+          "cycle_l",
+          "cycle_r"
+        ],
+        [
+          "cycle_r",
+          "cycle_l"
+        ],
+        [
+          "dec_all",
+          "inc_all"
+        ],
+        [
+          "inc_all",
+          "dec_all"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "add_k",
+          "sub_k"
+        ],
+        [
+          "phase_shift",
+          "phase_shift"
+        ],
+        [
+          "rot_k",
+          "unrot_k"
+        ],
+        [
+          "sub_k",
+          "add_k"
+        ],
+        [
+          "twist_graph",
+          "twist_graph"
+        ],
+        [
+          "unrot_k",
+          "rot_k"
+        ],
+        [
+          "xor_k",
+          "xor_k"
+        ]
+      ],
+      "identities": [
+        [
+          "add_k",
+          "0"
+        ],
+        [
+          "rot_k",
+          "0"
+        ],
+        [
+          "rot_k",
+          "5"
+        ],
+        [
+          "sub_k",
+          "0"
+        ],
+        [
+          "unrot_k",
+          "0"
+        ],
+        [
+          "unrot_k",
+          "5"
+        ],
+        [
+          "xor_k",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 24
+    },
+    "g4_macros": [
+      "macro2:flip_ends(phase_shift)",
+      "macro2:phase_shift(cycle_l)",
+      "macro2:flip_ends(xor_k)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G2",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G2",
+    "v6_hardprune_dropped": 4,
+    "g1_disc_ops": 3957,
+    "g2_disc_ops": 3404,
+    "g3_disc_ops": 5591,
+    "g4_disc_ops": 6311,
+    "v6_disc_ops": 8528,
+    "lineage_head_sha256": "2a8986b1a3288e1528652cd0f13eea86c4e007edcf41ee2a01683085b8e08fe0"
+  },
+  {
+    "domain": "graph_state_dev",
+    "seed": 7310,
+    "r1_inverses_count": 15,
+    "g2_law_compiled_count": 15,
+    "g2_r2_synthesized_count": 1,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "flip_ends",
+        "invert_mod",
+        "swap_01",
+        "swap_23"
+      ],
+      "idempotents": [
+        "clamp7",
+        "zero_node0"
+      ],
+      "unary_cancellations": [
+        [
+          "cycle_l",
+          "cycle_r"
+        ],
+        [
+          "cycle_r",
+          "cycle_l"
+        ],
+        [
+          "dec_all",
+          "inc_all"
+        ],
+        [
+          "inc_all",
+          "dec_all"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "add_k",
+          "sub_k"
+        ],
+        [
+          "phase_shift",
+          "phase_shift"
+        ],
+        [
+          "rot_k",
+          "unrot_k"
+        ],
+        [
+          "sub_k",
+          "add_k"
+        ],
+        [
+          "twist_graph",
+          "twist_graph"
+        ],
+        [
+          "unrot_k",
+          "rot_k"
+        ],
+        [
+          "xor_k",
+          "xor_k"
+        ]
+      ],
+      "identities": [
+        [
+          "add_k",
+          "0"
+        ],
+        [
+          "rot_k",
+          "0"
+        ],
+        [
+          "rot_k",
+          "5"
+        ],
+        [
+          "sub_k",
+          "0"
+        ],
+        [
+          "unrot_k",
+          "0"
+        ],
+        [
+          "unrot_k",
+          "5"
+        ],
+        [
+          "xor_k",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 24
+    },
+    "g4_macros": [
+      "macro2:xor_k(cycle_r)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G3",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G3",
+    "v6_hardprune_dropped": 3,
+    "g1_disc_ops": 3950,
+    "g2_disc_ops": 3424,
+    "g3_disc_ops": 5795,
+    "g4_disc_ops": 6035,
+    "v6_disc_ops": 7935,
+    "lineage_head_sha256": "5c1f4e8174604c357566233e97c022df1a491fba5eb5f94ce7bcf5ed0792b13e"
+  },
+  {
+    "domain": "graph_state_dev",
+    "seed": 7311,
+    "r1_inverses_count": 15,
+    "g2_law_compiled_count": 15,
+    "g2_r2_synthesized_count": 1,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "flip_ends",
+        "invert_mod",
+        "swap_01",
+        "swap_23"
+      ],
+      "idempotents": [
+        "clamp7",
+        "zero_node0"
+      ],
+      "unary_cancellations": [
+        [
+          "cycle_l",
+          "cycle_r"
+        ],
+        [
+          "cycle_r",
+          "cycle_l"
+        ],
+        [
+          "dec_all",
+          "inc_all"
+        ],
+        [
+          "inc_all",
+          "dec_all"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "add_k",
+          "sub_k"
+        ],
+        [
+          "phase_shift",
+          "phase_shift"
+        ],
+        [
+          "rot_k",
+          "unrot_k"
+        ],
+        [
+          "sub_k",
+          "add_k"
+        ],
+        [
+          "twist_graph",
+          "twist_graph"
+        ],
+        [
+          "unrot_k",
+          "rot_k"
+        ],
+        [
+          "xor_k",
+          "xor_k"
+        ]
+      ],
+      "identities": [
+        [
+          "add_k",
+          "0"
+        ],
+        [
+          "rot_k",
+          "0"
+        ],
+        [
+          "rot_k",
+          "5"
+        ],
+        [
+          "sub_k",
+          "0"
+        ],
+        [
+          "unrot_k",
+          "0"
+        ],
+        [
+          "unrot_k",
+          "5"
+        ],
+        [
+          "xor_k",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 24
+    },
+    "g4_macros": [
+      "macro2:rot_k(inc_all)"
+    ],
+    "g4_reg_cap": 52,
+    "g5_elected": "G3",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G3",
+    "v6_hardprune_dropped": 5,
+    "g1_disc_ops": 3981,
+    "g2_disc_ops": 3420,
+    "g3_disc_ops": 5289,
+    "g4_disc_ops": 5529,
+    "v6_disc_ops": 8541,
+    "lineage_head_sha256": "a6b0fb8c93bfb68dd7e83a5db896ebbbbd7d32af202645e78d45ebb911d3df5d"
+  },
+  {
+    "domain": "graph_state_dev",
+    "seed": 7312,
+    "r1_inverses_count": 15,
+    "g2_law_compiled_count": 15,
+    "g2_r2_synthesized_count": 1,
+    "g2_r2_used_reg_count": 1,
+    "laws_discovered": {
+      "involutions": [
+        "flip_ends",
+        "invert_mod",
+        "swap_01",
+        "swap_23"
+      ],
+      "idempotents": [
+        "clamp7",
+        "zero_node0"
+      ],
+      "unary_cancellations": [
+        [
+          "cycle_l",
+          "cycle_r"
+        ],
+        [
+          "cycle_r",
+          "cycle_l"
+        ],
+        [
+          "dec_all",
+          "inc_all"
+        ],
+        [
+          "inc_all",
+          "dec_all"
+        ]
+      ],
+      "binary_cancellations": [
+        [
+          "add_k",
+          "sub_k"
+        ],
+        [
+          "phase_shift",
+          "phase_shift"
+        ],
+        [
+          "rot_k",
+          "unrot_k"
+        ],
+        [
+          "sub_k",
+          "add_k"
+        ],
+        [
+          "twist_graph",
+          "twist_graph"
+        ],
+        [
+          "unrot_k",
+          "rot_k"
+        ],
+        [
+          "xor_k",
+          "xor_k"
+        ]
+      ],
+      "identities": [
+        [
+          "add_k",
+          "0"
+        ],
+        [
+          "rot_k",
+          "0"
+        ],
+        [
+          "rot_k",
+          "5"
+        ],
+        [
+          "sub_k",
+          "0"
+        ],
+        [
+          "unrot_k",
+          "0"
+        ],
+        [
+          "unrot_k",
+          "5"
+        ],
+        [
+          "xor_k",
+          "0"
+        ]
+      ],
+      "commutatives": [],
+      "total_laws": 24
+    },
+    "g4_macros": [
+      "macro2:flip_ends(phase_shift)",
+      "macro2:phase_shift(cycle_l)",
+      "macro2:xor_k(swap_01)"
+    ],
+    "g4_reg_cap": 45,
+    "g5_elected": "G2",
+    "g5_rollback": "ROLLBACK_VERIFIED:G4->G2",
+    "v6_hardprune_dropped": 5,
+    "g1_disc_ops": 3986,
+    "g2_disc_ops": 3396,
+    "g3_disc_ops": 5358,
+    "g4_disc_ops": 6078,
+    "v6_disc_ops": 9505,
+    "lineage_head_sha256": "ffb9ecd68b0af9fa48d9031c477624efa5f1a4f5938a5ebd7dbea4be6f78be42"
+  }
+]

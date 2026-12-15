@@ -1,0 +1,10 @@
+{
+  "checkpoint_name": "v7_graph_state_dev_seed_7304",
+  "payload_sha256": "4074133bbd4f18227811e215a264c9a103a7b5b85d2f8813e438a1e3db591028",
+  "payload": {
+    "domain": "graph_state_dev",
+    "seed": 7304,
+    "rows_written": 392,
+    "lineage_head": "6970e0c416b48b7038f1af90265f2f9973d27391b52222653f280c97516c6423"
+  }
+}

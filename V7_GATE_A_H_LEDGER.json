@@ -1,0 +1,96 @@
+{
+  "schema": "cain42.v7_gate_a_h_ledger.v1",
+  "date_utc": "2026-12-15",
+  "standing_scientific_status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent external scientific replications: 0",
+  "overall_qualification": "NOT_ACHIEVED",
+  "gates": {
+    "Gate_A_Autonomous_Invention_and_Provenance": {
+      "acceptance_criteria": "Autonomously synthesize verified mechanisms from zero hardcoded inverses/laws with complete per-candidate provenance and human-vs-autonomous boundary.",
+      "previous_v6": "PASSED",
+      "current_v7": "PASSED",
+      "evidence_references": ["experiments/v7_lineage_records.json", "V7_FOUR_TIER_NOVELTY_REGISTRY.json", "v7_engine/v7_discovery_core.py"],
+      "failed_tests": [],
+      "missing_artifacts": [],
+      "remaining_dependencies": ["External verification of V7 source & traces"],
+      "next_experiment": "Protected external domain autonomous invention (pending authorization)",
+      "independent_reviewer_requirements": "Verify zero hardcoded inverses/laws in v7_discovery_core.py and v7_domains.py."
+    },
+    "Gate_B_Functional_Usefulness": {
+      "acceptance_criteria": "Sustained held-out solve gains across multiple domains over frozen G0 and strong handwritten baselines.",
+      "previous_v6": "PARTIAL",
+      "current_v7": "PARTIAL",
+      "evidence_references": ["experiments/V7_STATISTICS.json", "V7_SCIENTIFIC_CLOSEOUT_REPORT.md"],
+      "failed_tests": ["G4 vs HAND failed actual-ops cap on all 3 domains; G4/G5 plateaued over G3 in bitvectors & graphs"],
+      "missing_artifacts": ["Protected confirmatory Phase-III datasets (gated)"],
+      "remaining_dependencies": ["Authorization for protected confirmatory run"],
+      "next_experiment": "Larger-horizon (n>=200) and protected confirmatory study",
+      "independent_reviewer_requirements": "Re-execute run_v7_evolution.py on fresh holdout seeds."
+    },
+    "Gate_C_Causal_Contribution": {
+      "acceptance_criteria": "Paired causal ablations establish that discovered mechanisms (not randomness, memory bloat, or extra compute alone) drive gains.",
+      "previous_v6": "PASSED",
+      "current_v7": "PASSED",
+      "evidence_references": ["experiments/V7_STATISTICS.json", "experiments/v7_multidomain_raw.jsonl"],
+      "failed_tests": ["S6 AutonomousResearchPlanner vs fixed uniform schedule was NULL (0.0000 across all 3 domains)", "H6 G2 vs C_NO_INHERITANCE null in strings & graphs (PASS in bitvectors: +0.0301, Holm p=0.0488, 0.946x ops)"],
+      "missing_artifacts": [],
+      "remaining_dependencies": ["External replication of causal ablations"],
+      "next_experiment": "Ablate online yield refinement separately from dev-fold rollback",
+      "independent_reviewer_requirements": "Recompute contrasts via experiments/v7_statistical_auditor.py."
+    },
+    "Gate_D_Compute_Matched_Advantage": {
+      "acceptance_criteria": "Beat frozen predecessor, compute-matched nonrecursive search, and strong handwritten baseline under 100% itemized actual spent ops <= 1.00x.",
+      "previous_v6": "PARTIAL",
+      "current_v7": "PARTIAL",
+      "evidence_references": ["experiments/V7_STATISTICS.json"],
+      "failed_tests": ["H4 G4 vs C_HANDWRITTEN exceeded actual ops cap (1.112x bitvectors, 1.174x graphs, 1.238x strings) despite beating HAND in solve rate (+0.0255 to +0.0509) and eval-only ops (0.972x-0.997x)"],
+      "missing_artifacts": ["Larger downstream evaluation horizon (n>=150-200 tasks) to test total amortization <= 1.00x vs zero-discovery C_HANDWRITTEN"],
+      "remaining_dependencies": ["Horizon-amortization study + protected confirmatory run"],
+      "next_experiment": "Test G2/G3 soft EB ranking over n=200 held-out tasks/seed (note: G3 ALREADY beat C_COMPUTE_MATCHED_NONREC at <=0.996x actual ops in both strings & bitvectors, and G2 beat G1 at 0.949x-0.990x actual ops!)",
+      "independent_reviewer_requirements": "Audit V7Ledger to confirm zero unbilled ops."
+    },
+    "Gate_E_Unseen_External_Transfer": {
+      "acceptance_criteria": "Transfer unmodified discovery engine to >= 2 external unseen benchmarks not authored by CAIN.",
+      "previous_v6": "PARTIAL_DEV_ONLY_PROTECTED_NOT_STARTED",
+      "current_v7": "PARTIAL_3_DEV_DOMAINS_PROTECTED_NOT_STARTED",
+      "evidence_references": ["v7_engine/v7_domains.py", "experiments/V7_STATISTICS.json"],
+      "failed_tests": ["Protected SyGuS PBE Strings & SRBench Ground-Truth Equations NOT executed (stopped pending authorization)"],
+      "missing_artifacts": ["External non-CAIN-authored benchmark runs (SyGuS, SRBench)"],
+      "remaining_dependencies": ["External design review + explicit human authorization"],
+      "next_experiment": "Authorized Phase-III transfer on SyGuS PBE Strings & SRBench Equations",
+      "independent_reviewer_requirements": "Hold out reviewer-selected tasks from external public benchmarks."
+    },
+    "Gate_F_Genuine_Recursive_Improvement": {
+      "acceptance_criteria": "Successive generations causally improve the discovery/evaluation process itself at equal compute without hiding regressions.",
+      "previous_v6": "PARTIAL",
+      "current_v7": "PARTIAL",
+      "evidence_references": ["experiments/V7_STATISTICS.json", "experiments/v7_lineage_records.json"],
+      "failed_tests": ["G3->G4 marginal/plateau (+0.0139 strings, 0.0000 bitvectors, +0.0023 graphs)", "G4->G5 plateau/safety-governor only (+0.0023 / -0.0023 / -0.0046 at 1.19x-1.23x ops)", "G2->G1 dip -0.0093 on GraphStateDSL"],
+      "missing_artifacts": ["Demonstrated compounding beyond G3 (G4/G5 plateaued)"],
+      "remaining_dependencies": ["Redesign G4/G5 meta-mechanisms so G4 improves discovery rather than adding marginal macros"],
+      "next_experiment": "Evaluate whether G2+G3 soft EB generalizes to protected external domains",
+      "independent_reviewer_requirements": "Inspect generation-by-generation step contrasts S3, S4, S5, S10, S11, S12."
+    },
+    "Gate_G_Independent_Reproduction": {
+      "acceptance_criteria": "Independent reproduction/replication by >= 2 unaffiliated research groups on independent hardware with signed attestations and complete raw artifacts.",
+      "previous_v6": "NOT_STARTED",
+      "current_v7": "NOT_STARTED",
+      "evidence_references": ["external_replication/DARLA_BROWN_AND_TWO_LAB_PROGRAM.md"],
+      "failed_tests": ["0 Class-E independent scientific replications across all CAIN-42 studies"],
+      "missing_artifacts": ["2 unaffiliated group replications of V7", "Remaining raw zip/seed/log upload on Darla Brown's Zenodo 25246277 (KSR-81R Class-D attestation)"],
+      "remaining_dependencies": ["Explicit authorization to contact Darla Brown and >=2 unaffiliated laboratories"],
+      "next_experiment": "Authorized external replication outreach using shipped V7 kit",
+      "independent_reviewer_requirements": "Run V7 on independent hardware, publish raw JSONL + logs + detached Ed25519 attestation."
+    },
+    "Gate_H_Reproducibility_and_Governance": {
+      "acceptance_criteria": "Pre-launch freeze, complete manifests, fail-closed quorum/resource governance, 100% deterministic reproduction, and tamper rejection.",
+      "previous_v6": "PARTIAL",
+      "current_v7": "PARTIAL",
+      "evidence_references": ["verifier/verify_v7_offline.py", "verifier/tamper_test.py", "adversarial/V7_ADVERSARIAL_TEST_RESULTS.json", "V6_REPRODUCTION_AND_DEPENDENCY_REPORT.md"],
+      "failed_tests": [],
+      "missing_artifacts": ["External RFC-3161 TSA token for V7 & independent third-party rerun of V7"],
+      "remaining_dependencies": ["External verification pass by unaffiliated reviewer"],
+      "next_experiment": "Independent rerun confirming 504/504 bit-exact rows (now including C_RANDOM_SEARCH via SHA-256 seeding)",
+      "independent_reviewer_requirements": "Run python3 -I -B verifier/verify_v7_offline.py && python3 -I -B verifier/tamper_test.py."
+    }
+  }
+}

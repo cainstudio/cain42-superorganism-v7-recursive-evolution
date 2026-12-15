@@ -1,0 +1,10 @@
+{
+  "checkpoint_name": "v7_bitvector_algebra_dev_seed_7202",
+  "payload_sha256": "6a3b3b0f9ebc82625ae9514b6b9737eca9ea9f42bbbdc522e42fc0ad0026a72d",
+  "payload": {
+    "domain": "bitvector_algebra_dev",
+    "seed": 7202,
+    "rows_written": 196,
+    "lineage_head": "fce35cf4d835597a795c94ba9677b92f7cd0e2b27cd748f1b25be17b1d3f6dce"
+  }
+}

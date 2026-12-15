@@ -1,0 +1,11 @@
+{
+  "timestamp_utc": "2026-12-15T18:31:51Z",
+  "proposal_id": "V7-EXP-001",
+  "proposal_sha256": "ed956da60ddf2f41c69ed41c3925c34d8fe9508514a3945d2fe05f5361d52d77",
+  "decision": "ALLOW",
+  "valid_signers": [
+    "cain-v1",
+    "cain-v2"
+  ],
+  "reasons": []
+}

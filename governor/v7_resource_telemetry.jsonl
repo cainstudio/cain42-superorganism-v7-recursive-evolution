@@ -1,0 +1,1 @@
+{"label": "v7_g0_g5_3domain_12seed_14arm", "workers": 1, "wall_s": 417.5755, "cpu_s": 278.6877, "peak_rss_mb": 390.84, "disk_delta_bytes": 401177, "pre_free_disk_gb": 17.069, "post_free_disk_gb": 17.075, "post_ram_avail_mb": 1048.1, "post_swap_free_mb": 8.2, "status": "OK"}

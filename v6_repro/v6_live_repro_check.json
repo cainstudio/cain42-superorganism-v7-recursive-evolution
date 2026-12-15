@@ -1,0 +1,52 @@
+{
+  "v6_commit": "15540aabd6095b527649ea3633949192a5e8e174",
+  "live_reproduction_seeds": [
+    [
+      "string_cipher_dev",
+      3001
+    ],
+    [
+      "bitvector_algebra_dev",
+      4001
+    ]
+  ],
+  "seed_arm_rows_checked": 26,
+  "exact_deterministic_matches": 24,
+  "mismatches": [
+    [
+      [
+        "string_cipher_dev",
+        3001,
+        "C_RANDOM_SEARCH"
+      ],
+      [
+        9,
+        1428.17,
+        0
+      ],
+      [
+        9,
+        1465.04,
+        0
+      ]
+    ],
+    [
+      [
+        "bitvector_algebra_dev",
+        4001,
+        "C_RANDOM_SEARCH"
+      ],
+      [
+        4,
+        1618.46,
+        0
+      ],
+      [
+        3,
+        1589.08,
+        0
+      ]
+    ]
+  ],
+  "wall_s": 18.98
+}
