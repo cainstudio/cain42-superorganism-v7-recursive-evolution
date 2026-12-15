@@ -1,5 +1,7 @@
 # CAIN-42 Superorganism V7 — Maximum Recursive Evolution (2026-12-15)
 
+> **Correction (15 December 2026):** the primary-test count is 4 of 18, not 9 of 18, and bit vectors are 1/6, not 5/6. See [CORRECTION_2026-12-15.md](CORRECTION_2026-12-15.md). The original text below is unchanged.
+
 | AGI | RSI | LEVEL E | Independent External Scientific Replications (Class E) |
 |:---:|:---:|:---:|:---:|
 | **NOT ESTABLISHED** | **EXPERIMENTAL** | **NOT ESTABLISHED** | **0** |
